@@ -1,7 +1,9 @@
 import { ReactNode } from 'react'
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
-import BottomNav from '@/components/BottomNav'
+import BottomNav from '/Users/udayvyas/us-app/src/components/BottomNav'
+
+export const dynamic = 'force-dynamic'
 
 export default async function AppLayout({ children }: { children: ReactNode }) {
   const supabase = await createClient()
