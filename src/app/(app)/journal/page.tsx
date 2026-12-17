@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic'
 export default function JournalPage() {
   return (
     <div className="pb-32 pt-6 px-4 safe-area-inset-top max-w-[500px] mx-auto">
