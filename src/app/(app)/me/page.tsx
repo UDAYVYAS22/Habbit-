@@ -1,0 +1,10 @@
+export default function MePage() {
+  return (
+    <div className="pb-32 pt-6 px-4 safe-area-inset-top max-w-[500px] mx-auto">
+      <h1 className="text-2xl font-bold text-[#111] mb-6">Me</h1>
+      <div className="bg-white rounded-[24px] p-6 border border-[#EEE] space-y-4">
+        <p className="text-[#666]">Profile, badges, XP, privacy settings — coming in Phase 5</p>
+      </div>
+    </div>
+  )
+}
